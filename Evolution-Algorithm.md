@@ -1,0 +1,2 @@
+In artificial intelligence, an evolutionary algorithm (EA) is a subset of evolutionary computation, a generic population-based metaheuristic optimization algorithm. An EA uses mechanisms inspired by biological evolution, such as reproduction, mutation, recombination, and selection.
+Evolutionary algorithm - Wikipedia, the free encyclopedia
