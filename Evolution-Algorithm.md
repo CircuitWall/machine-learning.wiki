@@ -106,7 +106,7 @@ A little optimization:
 
 So result:
 ```
-
+Best child round:1 score:-1300.0 config:[0, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100]
 Best child round:2 score:-1110.0 config:[0, 100, 100, 100, 6, 100, 100, 100, 100, 100, 100, 4, 100, 100]
 Best child round:3 score:-923.0 config:[0, 100, 100, 100, 6, 100, 12, 100, 0, 100, 5, 100, 100, 100]
 Best child round:4 score:-713.0 config:[0, 100, 100, 3, 6, 44, 100, 1, 31, 100, 27, 100, 100, 1]
